@@ -1,3 +1,15 @@
 venv/
 __pycache__/
 .env
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+data/*.pdf
